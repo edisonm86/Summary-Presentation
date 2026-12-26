@@ -1,81 +1,29 @@
-# 🧾 Cybersecurity Strategy & Implementation – Board Presentation (Project 3)
+# Board presentation: cybersecurity strategy and implementation
 
-This repository contains my final deliverable for **CSIA 485: Cybersecurity Management and Policy Capstone** at the University of Maryland Global Campus. The presentation summarizes the **Cybersecurity Strategy** and **Implementation Plan** for **Padgett-Beale Financial Services (PBI-FS)**, created to support the Board of Directors' decision-making during the acquisition of Island Banking Services.
+Part 3 of 3 of my capstone for CSIA 485 at University of Maryland Global Campus. Previous: [Strategy and plan of action](https://github.com/edisonm86/Cybersecurity-Strategy-Plan-of-Action) · [Implementation plan](https://github.com/edisonm86/Implementation-Plan)
 
----
+**[View the slides with speaker notes (PDF, 30 pages)](Presentation.pdf)**
 
-## 🎯 Purpose
+This deck asks a fictional board of directors to approve the security program from parts 1 and 2. It concentrates on what the program costs, what could go wrong, and what the company gets for the money.
 
-The goal of this presentation is to secure executive approval for the proposed cybersecurity program by:
+## What the board is asked to approve
 
-- Summarizing the strategy and implementation plan
-- Highlighting organizational and compliance risks
-- Recommending mitigation strategies for success
-- Demonstrating business value and ROI
+- A five-part strategy: governance, training, access control, monitoring, and infrastructure
+- A 12-month rollout
+- A first-year budget of $1.09 million, then $300,000 to $400,000 a year
 
----
+## What could get in the way
 
-## 🧩 Presentation Highlights
-
-- **Overview of the M&A Effort**
-  - Background of Island Banking Services acquisition
-  - Regulatory and legal drivers
-  - Risk segregation via subsidiary model (PBI-FS)
-
-- **Cybersecurity Strategy**
-  - Governance structure and GRC adoption
-  - Security awareness and insider threat training
-  - IAM controls with MFA and RBAC
-  - SIEM and centralized monitoring
-  - Secure, segmented infrastructure redesign
-
-- **Implementation Plan**
-  - SDLC-based roadmap with 7 phases
-  - Baseline and compensatory controls
-  - $1.09M year-one budget
-  - Technology acquisition plan
-  - “To-Be” enterprise IT architecture
-
-- **Top 5 Barriers to Success**
-  - Vendor interoperability challenges
-  - Regulatory complexity
-  - Employee resistance to change
-  - Residual threats from legacy assets
-  - Emerging cyber threats (e.g. APTs, ransomware)
-
-- **Recommendations & Business Benefits**
-  - Board approval for full adoption
-  - Benefits include:
-    - Legal & regulatory compliance
-    - Reduced breach and fraud risk
-    - Improved operational resilience
-    - Scalable IT for future growth
-    - Strengthened customer trust
+| Barrier | Proposed response |
+|---|---|
+| Vendors with inconsistent security | Security SLAs, compliance attestations, recurring audits |
+| Overlapping regulations (GLBA, SOX, BSA) | A GRC platform and outside legal advisors |
+| Staff resistance to change | Gamified training, visible leadership support, peer advocates |
+| Threats hidden in inherited systems | Forensic audits, then isolate or decommission |
+| Natural disasters, geopolitical instability, and advanced attackers | Encrypted offsite backups, recovery tests, 24/7 incident response |
 
 ---
 
-## 📂 Files
+Edison Maniwang · [LinkedIn](https://www.linkedin.com/in/edisonmaniwang)
 
-- [Presentation.pdf](https://github.com/edisonm86/Summary-Presentation/blob/4223ccdb6f70fca793d8dc4d5e9ab8224f18c436/Presentation.pdf) – Final slide deck with speaker notes  
-
----
-
-## 📜 Frameworks & Standards Cited
-
-- NIST Cybersecurity Framework v1.1  
-- NIST SP 800-53 Rev 5  
-- ISO/IEC 27001:2022 & 27002:2022  
-- CIS Controls v8.1  
-- Vee Life Cycle Model (SEBoK)
-
----
-
-## 📝 Author
-
-**Edison Maniwang**  
-B.S. in Cybersecurity Management & Policy  
-[LinkedIn](https://www.linkedin.com/in/edisonmaniwang) | [Credly Security+](https://www.credly.com/badges/6870d092-d469-4c43-a4d2-5378cd4adf0a/linked_in_profile)
-
----
-
-> _This project is an academic simulation. All scenarios, companies, and names are fictional unless otherwise cited._
+*Academic project. The companies and scenario are fictional.*
